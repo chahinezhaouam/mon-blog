@@ -1,50 +1,122 @@
 body{
+
+    /* ⚠ Le devoir demandait Verdana pour le corps du texte.
+       Ici Arial est utilisé. */
+
     font-family:Arial, Helvetica, sans-serif;
+
     background:#eef2f7;
+
+    /* ✅ Très joli fond clair. */
 }
+
 h1{
-    background-color: #243b53;
+
+    background-color:#243b53;
+
+    /* ✅ Très belle couleur pour l'en-tête. */
+
     color:white;
+
     text-align:center;
+
     padding:50px 20px;
+
     font-size:48px;
-    font-weight:bold
+
+    font-weight:bold;
+
+    /* ⚠ Bonne pratique : ajouter un ; après font-weight:bold */
 }
+
 .article{
+
     width:90%;
+
     max-width:1100px;
+
     margin:35px auto;
+
     background:white;
+
+    /* ✅ Fond blanc conforme au sujet. */
+
     padding:40px;
+
+    /* ✅ Coins arrondis présents. */
+
     border-radius:15px;
+
+    /* ✅ Ombre bien réalisée. */
+
     box-shadow:0 5px 15px rgba(0,0,0,0.15);
 }
+
 .article h2{
+
     text-align:center;
+
+    /* ✅ Titres centrés. */
+
     color:#243b53;
+
     font-size:42px;
+
     margin-bottom:30px;
+
+    /* ⚠ Il manque letter-spacing demandé dans le devoir. */
 }
+
 .article p{
+
     font-size:22px;
+
     line-height:1.8;
+
     color:#2e4a68;
+
     margin-bottom:20px;
+
+    /* ⚠ Il manque text-align: justify. */
+
+    /* ⚠ Il manque également word-spacing. */
 }
+
 .info p{
-    color: rgb(161, 156, 156);
-    font-style: italic;
-    font-size: 16px;
+
+    color:rgb(161,156,156);
+
+    font-style:italic;
+
+    font-size:16px;
+
+    /* ✅ Auteur et date sont bien différenciés. */
 }
+
 footer{
+
     background:#243b53;
+
+    /* ✅ Footer bien réalisé. */
+
     color:white;
+
     text-align:center;
+
     padding:25px;
+
     margin-top:40px;
 }
 
 footer p{
+
     margin:10px 0;
+
     font-size:16px;
 }
+
+/* ⚠ Il manque un style de texte barré (<s> ou text-decoration: line-through).
+   Le devoir demandait un texte souligné, un texte barré et un texte en gras. */
+
+/* ⚠ Il manque également un texte en gras (<strong> ou font-weight:bold)
+   dans le contenu des articles. */
